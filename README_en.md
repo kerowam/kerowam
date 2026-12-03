@@ -5,7 +5,7 @@
   **Python Developer | Automation | Data Analysis | Educational Technology**  
   📍 Málaga, Spain
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/germanfredes/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/germ%C3%A1n-iv%C3%A1n-fredes-gonz%C3%A1lez/)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:germanfredes1988@protonmail.com)
   [![42 Málaga](https://img.shields.io/badge/gfredes---white?style=for-the-badge&logo=42&logoColor=black)](https://www.42malaga.com/)
   
